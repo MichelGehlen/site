@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roda Livre Skate Shop</title>
+    <style>
+      :root {
+        --bg: #0f0f13;
+        --bg-soft: #191a22;
+        --text: #f5f5f7;
+        --muted: #b2b6c7;
+        --accent: #f53d6b;
+        --accent-2: #55e6c1;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        color: var(--text);
+        background: radial-gradient(circle at top right, #212339, var(--bg) 45%);
+        line-height: 1.5;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .container {
+        width: min(1120px, 92%);
+        margin: 0 auto;
+      }
+
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 99;
+        background: rgba(15, 15, 19, 0.84);
+        backdrop-filter: blur(6px);
+        border-bottom: 1px solid #2e3042;
+      }
+
+      .nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 0;
+      }
+
+      .logo {
+        font-weight: 900;
+        font-size: 1.25rem;
+        letter-spacing: 1px;
+      }
+
+      .logo span {
+        color: var(--accent);
+      }
+
+      .menu {
+        display: flex;
+        gap: 1.2rem;
+        color: var(--muted);
+      }
+
+      .hero {
+        padding: 5.5rem 0 4rem;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 2rem;
+        align-items: center;
+      }
+
+      .hero h1 {
+        font-size: clamp(2rem, 4vw, 3.3rem);
+        margin-bottom: 1rem;
+      }
+
+      .hero p {
+        color: var(--muted);
+        margin-bottom: 1.5rem;
+        max-width: 56ch;
+      }
+
+      .btns {
+        display: flex;
+        gap: 0.8rem;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        padding: 0.75rem 1rem;
+        border-radius: 999px;
+        font-weight: 700;
+        border: 1px solid transparent;
+        transition: 0.2s;
+      }
+
+      .btn.primary {
+        background: var(--accent);
+      }
+
+      .btn.secondary {
+        border-color: #3a3d55;
+        color: var(--muted);
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .hero-card {
+        background: linear-gradient(160deg, #262a44, #181b2a);
+        border: 1px solid #343957;
+        border-radius: 1rem;
+        padding: 1.2rem;
+      }
+
+      .hero-card img {
+        width: 100%;
+        border-radius: 0.75rem;
+        height: 260px;
+        object-fit: cover;
+      }
+
+      .tag {
+        color: var(--accent-2);
+        margin-top: 0.75rem;
+        font-size: 0.9rem;
+      }
+
+      section {
+        padding: 3rem 0;
+      }
+
+      .section-title {
+        margin-bottom: 1.3rem;
+        font-size: 1.6rem;
+      }
+
+      .products {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 1rem;
+      }
+
+      .card {
+        background: var(--bg-soft);
+        border: 1px solid #2f3145;
+        border-radius: 0.9rem;
+        padding: 1rem;
+      }
+
+      .card img {
+        width: 100%;
+        height: 165px;
+        object-fit: cover;
+        border-radius: 0.7rem;
+      }
+
+      .card h3 {
+        margin-top: 0.8rem;
+        margin-bottom: 0.3rem;
+      }
+
+      .card p {
+        color: var(--muted);
+        font-size: 0.95rem;
+      }
+
+      .price {
+        margin-top: 0.65rem;
+        color: var(--accent-2);
+        font-weight: 700;
+      }
+
+      .about {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+        gap: 1rem;
+      }
+
+      .about-box {
+        background: var(--bg-soft);
+        border: 1px solid #2f3145;
+        border-radius: 0.9rem;
+        padding: 1rem;
+      }
+
+      footer {
+        margin-top: 1rem;
+        border-top: 1px solid #2f3145;
+        text-align: center;
+        padding: 1.4rem 0 2rem;
+        color: var(--muted);
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container nav">
+        <a href="#" class="logo">RODA <span>LIVRE</span></a>
+        <nav class="menu">
+          <a href="#produtos">Produtos</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-grid">
+          <div>
+            <h1>Skate shop feita para quem vive a rua.</h1>
+            <p>
+              Shapes, trucks, rodas, roupas e acessórios com as melhores marcas.
+              Monte seu setup completo e receba em todo o Brasil.
+            </p>
+            <div class="btns">
+              <a class="btn primary" href="#produtos">Ver coleção</a>
+              <a class="btn secondary" href="#sobre">Nossa história</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <img
+              src="https://images.unsplash.com/photo-1503785640985-f62e3aeee448?auto=format&fit=crop&w=1200&q=80"
+              alt="Skatista andando no corrimão"
+            />
+            <p class="tag">🔥 Drop da semana: 15% OFF em shapes maple</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="produtos" class="container">
+        <h2 class="section-title">Produtos em destaque</h2>
+        <div class="products">
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1547448415-e9f5b28e570d?auto=format&fit=crop&w=800&q=80" alt="Shape de skate" />
+            <h3>Shape Maple Pro</h3>
+            <p>Resistente, leve e com ótimo pop para street e park.</p>
+            <p class="price">R$ 259,90</p>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1511406361295-0a1ff814c0ce?auto=format&fit=crop&w=800&q=80" alt="Rodas de skate" />
+            <h3>Rodas 53mm 101A</h3>
+            <p>Controle e velocidade para quem gosta de manobra técnica.</p>
+            <p class="price">R$ 189,90</p>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1605980766335-d3a5f61ea5f9?auto=format&fit=crop&w=800&q=80" alt="Tênis de skate" />
+            <h3>Tênis Vulcanized</h3>
+            <p>Grip forte no shape e durabilidade para sessões intensas.</p>
+            <p class="price">R$ 349,90</p>
+          </article>
+          <article class="card">
+            <img src="https://images.unsplash.com/photo-1627626775846-12267e4c76cb?auto=format&fit=crop&w=800&q=80" alt="Moletom de skate" />
+            <h3>Moletom Oversized</h3>
+            <p>Conforto, estilo e identidade skate para o dia a dia.</p>
+            <p class="price">R$ 229,90</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="sobre" class="container">
+        <h2 class="section-title">Por que comprar na Roda Livre?</h2>
+        <div class="about">
+          <div class="about-box">
+            <h3>Entrega rápida</h3>
+            <p>Envio em até 24h para pedidos aprovados em dias úteis.</p>
+          </div>
+          <div class="about-box">
+            <h3>Curadoria de marcas</h3>
+            <p>Selecionamos produtos testados por quem anda de verdade.</p>
+          </div>
+          <div class="about-box">
+            <h3>Atendimento de skatista</h3>
+            <p>Suporte para te ajudar a montar setup ideal para seu rolê.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contato">
+      <div class="container">
+        <p>Roda Livre Skate Shop · contato@rodalivre.com · (11) 99999-0000</p>
+      </div>
+    </footer>
+  </body>
+</html>

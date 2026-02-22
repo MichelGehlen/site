@@ -1,0 +1,15 @@
+services:
+  skateshop:
+    build: .
+    container_name: skateshop-app
+    ports:
+      - "8000:8000"
+    environment:
+      - PORT=8000
+      - SKATESHOP_DB=/data/skateshop.db
+    volumes:
+      - skateshop_data:/data
+    restart: unless-stopped
+
+volumes:
+  skateshop_data:
